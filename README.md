@@ -84,6 +84,12 @@ This creates two problems:
 | **cursor-agent CLI** | `which cursor-agent` | `curl https://cursor.com/install -fsS \| bash` |
 | **gum** (optional) | `which gum` | Installer offers to install, or `brew install gum` |
 
+## Running locally
+
+- **Install dependencies** – If the project has a package.json, run `npm install` (or the repo's preferred package manager).
+- **Run tests** – Execute the test suite (e.g. `npm test` or the `test_command` from your `RALPH_TASK.md`).
+- **Run the app** – Start Ralph with `./.cursor/ralph-scripts/ralph-setup.sh` after installation.
+
 ## Quick Start
 
 ### 1. Install Ralph
